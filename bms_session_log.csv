@@ -1,0 +1,525 @@
+timestamp,voltage,current,temperature,soc,soh,faults,alert_severity
+2026-02-23T09:58:59,4.191,0.795,21.65,99.9,99.11,,ADVISORY
+2026-02-23T09:59:02,4.214,0.908,27.48,99.9,98.58,Overcharge Pattern Detected — voltage high while charging at high SoC,ADVISORY
+2026-02-23T09:59:09,4.168,1.916,28.42,99.91,97.84,,ADVISORY
+2026-02-23T10:07:39,2.76,-4.08,62.0,86.45,97.07,Thermal Runaway Risk — High temp + high current simultaneously|Voltage/SoC Mismatch (2.76V vs expected 4.01V) — possible cell imbalance,WARNING
+2026-02-23T10:07:45,2.76,-4.08,62.0,86.45,97.07,Thermal Runaway Risk — High temp + high current simultaneously|Voltage/SoC Mismatch (2.76V vs expected 4.01V) — possible cell imbalance,WARNING
+2026-02-23T10:07:45,2.76,-4.08,62.0,86.45,97.07,Thermal Runaway Risk — High temp + high current simultaneously|Voltage/SoC Mismatch (2.76V vs expected 4.01V) — possible cell imbalance,WARNING
+2026-02-23T10:07:46,2.76,-4.08,62.0,86.45,97.07,Thermal Runaway Risk — High temp + high current simultaneously|Voltage/SoC Mismatch (2.76V vs expected 4.01V) — possible cell imbalance,WARNING
+2026-02-23T10:08:13,2.76,-4.08,62.0,86.45,97.07,Thermal Runaway Risk — High temp + high current simultaneously|Voltage/SoC Mismatch (2.76V vs expected 4.01V) — possible cell imbalance,WARNING
+2026-02-23T10:08:48,2.76,2.14,62.0,86.39,97.41,Voltage/SoC Mismatch (2.76V vs expected 4.01V) — possible cell imbalance,WARNING
+2026-02-23T10:09:01,2.76,2.14,62.0,86.39,97.41,Voltage/SoC Mismatch (2.76V vs expected 4.01V) — possible cell imbalance,WARNING
+2026-02-23T10:09:27,2.76,2.14,9.5,86.39,97.8,Voltage/SoC Mismatch (2.76V vs expected 4.01V) — possible cell imbalance,WARNING
+2026-02-23T10:09:44,3.45,2.14,9.5,87.29,97.7,Voltage/SoC Mismatch (3.45V vs expected 4.02V) — possible cell imbalance,OK
+2026-02-23T10:11:08,3.78,0.68,25.0,99.9,99.01,,OK
+2026-02-23T10:19:59,3.78,0.68,25.0,99.9,99.01,,OK
+2026-02-23T10:20:31,3.78,0.68,25.0,99.9,99.01,,OK
+2026-02-23T10:21:29,3.78,0.68,25.0,99.9,99.01,,OK
+2026-02-24T20:22:20,4.32,4.37,73.5,98.29,100.0,Thermal Runaway Risk — High temp + high current simultaneously|Severe Thermal Stress — 73.5°C exceeds safe operating zone|Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-24T20:26:07,3.78,0.68,25.0,78.53,100.0,,OK
+2026-02-24T20:41:06,3.78,0.68,25.0,78.53,100.0,,OK
+2026-02-24T20:41:43,4.199,0.882,26.76,94.03,100.0,,ADVISORY
+2026-02-24T20:41:45,4.192,1.415,28.31,98.08,100.0,,ADVISORY
+2026-02-24T20:41:46,4.17,1.131,28.47,96.2,100.0,,ADVISORY
+2026-02-24T20:41:48,4.168,0.91,26.17,94.01,100.0,,ADVISORY
+2026-02-24T20:41:50,4.179,0.718,26.67,93.34,100.0,,ADVISORY
+2026-02-24T20:41:51,4.154,1.189,29.04,95.97,100.0,,ADVISORY
+2026-02-24T20:41:52,4.161,0.977,27.27,94.09,100.0,,ADVISORY
+2026-02-24T20:41:53,4.145,1.148,27.72,94.19,100.0,,OK
+2026-02-24T20:41:58,4.128,1.528,28.11,97.58,100.0,,OK
+2026-02-24T20:42:03,4.113,0.842,26.43,93.92,100.0,,OK
+2026-02-24T20:42:08,4.111,1.341,28.15,95.19,100.0,,OK
+2026-02-24T20:42:13,4.128,1.071,29.27,95.78,100.0,,OK
+2026-02-24T20:42:18,4.093,1.978,29.06,100.0,100.0,,OK
+2026-02-24T20:42:23,4.112,1.788,29.78,99.65,100.0,,OK
+2026-02-24T20:42:25,4.074,1.78,28.73,98.29,100.0,,OK
+2026-02-24T20:42:26,4.065,1.212,29.09,95.73,100.0,,OK
+2026-02-24T20:42:31,4.084,1.581,29.08,98.87,100.0,,OK
+2026-02-24T20:42:36,4.048,1.421,28.3,96.11,100.0,,OK
+2026-02-24T20:42:41,4.048,1.35,28.04,95.18,100.0,,OK
+2026-02-24T20:42:46,4.06,1.393,29.57,96.13,100.0,,OK
+2026-02-24T20:42:49,4.053,1.409,28.45,95.5,100.0,,OK
+2026-02-24T20:42:54,4.042,1.321,27.85,95.16,100.0,,OK
+2026-02-24T20:42:59,4.007,0.68,27.25,92.66,100.0,,OK
+2026-02-24T20:43:02,4.031,1.251,28.2,94.59,100.0,,OK
+2026-02-24T20:43:02,3.78,0.68,25.0,78.53,100.0,,OK
+2026-02-25T09:33:23,3.78,0.68,25.0,78.53,100.0,,OK
+2026-02-25T12:04:08,3.78,0.68,25.0,78.53,100.0,,OK
+2026-02-25T12:05:30,3.78,0.68,76.5,78.84,100.0,Severe Thermal Stress — 76.5°C exceeds safe operating zone,WARNING
+2026-02-25T12:12:51,4.205,1.724,29.24,99.74,100.0,Overcharge Pattern Detected — voltage high while charging at high SoC,ADVISORY
+2026-02-25T12:12:53,4.177,1.916,30.51,99.66,100.0,,ADVISORY
+2026-02-25T12:12:55,4.19,1.749,29.51,99.72,100.0,,ADVISORY
+2026-02-25T12:12:56,4.191,1.425,28.51,98.09,100.0,,ADVISORY
+2026-02-25T12:12:59,4.157,1.282,27.83,94.34,100.0,,ADVISORY
+2026-02-25T12:13:03,4.154,1.402,28.61,97.21,100.0,,ADVISORY
+2026-02-25T12:13:07,4.159,1.576,29.59,98.86,100.0,,ADVISORY
+2026-02-25T12:13:10,4.123,1.287,26.63,94.32,100.0,,OK
+2026-02-25T12:13:14,4.144,1.331,28.72,96.32,100.0,,OK
+2026-02-25T12:13:17,4.113,1.215,28.32,94.27,100.0,,OK
+2026-02-25T12:13:21,4.117,1.124,29.87,95.6,100.0,,OK
+2026-02-25T12:13:24,4.109,0.722,27.09,93.93,100.0,,OK
+2026-02-25T12:13:28,4.124,1.154,28.86,96.2,100.0,,OK
+2026-02-25T12:13:31,4.153,1.392,28.31,95.27,100.0,,ADVISORY
+2026-02-25T12:13:34,4.127,1.035,28.03,94.18,100.0,,OK
+2026-02-25T12:13:38,4.102,1.078,27.44,94.21,100.0,,OK
+2026-02-25T12:13:41,4.101,1.308,28.69,95.13,100.0,,OK
+2026-02-25T12:13:45,4.092,1.193,26.81,94.27,100.0,,OK
+2026-02-25T12:13:48,4.065,1.064,27.14,94.22,100.0,,OK
+2026-02-25T12:13:52,4.079,0.848,25.54,93.87,100.0,,OK
+2026-02-25T12:13:55,4.065,0.709,27.37,94.03,100.0,,OK
+2026-02-25T12:13:59,4.058,1.001,27.91,94.23,100.0,,OK
+2026-02-25T12:14:02,4.037,1.363,28.46,95.15,100.0,,OK
+2026-02-25T12:14:06,4.043,1.862,29.45,99.68,100.0,,OK
+2026-02-25T12:14:09,4.034,0.866,26.31,94.35,100.0,,OK
+2026-02-25T12:14:13,4.021,0.816,27.4,94.52,100.0,,OK
+2026-02-25T12:14:16,4.001,1.36,28.29,93.9,100.0,,OK
+2026-02-25T12:14:20,4.022,0.933,28.5,94.57,100.0,,OK
+2026-02-25T12:14:23,3.989,1.233,29.81,91.8,100.0,,OK
+2026-02-25T12:14:27,4.001,1.047,27.38,93.75,100.0,,OK
+2026-02-25T12:14:30,3.999,1.11,27.18,93.68,100.0,,OK
+2026-02-25T12:14:34,3.967,1.013,27.66,90.68,100.0,,OK
+2026-02-25T12:14:37,3.98,1.312,27.73,91.65,100.0,,OK
+2026-02-25T12:14:40,3.978,1.304,27.6,90.65,100.0,,OK
+2026-02-25T12:14:44,3.928,1.172,26.99,88.49,100.0,,OK
+2026-02-25T12:14:47,3.926,0.836,26.2,88.3,100.0,,OK
+2026-02-25T12:14:51,3.94,0.956,26.64,88.9,100.0,,OK
+2026-02-25T12:14:54,3.918,1.684,29.7,94.09,100.0,,OK
+2026-02-25T12:14:58,3.935,1.458,28.94,90.65,100.0,,OK
+2026-02-25T12:15:01,3.923,1.367,29.72,87.74,100.0,,OK
+2026-02-25T12:15:05,3.932,1.035,29.11,88.06,100.0,,OK
+2026-02-25T12:15:08,3.9,1.357,28.43,84.89,100.0,,OK
+2026-02-25T12:15:12,3.891,1.742,29.89,93.92,100.0,,OK
+2026-02-25T12:15:15,3.891,1.436,28.47,85.02,100.0,,OK
+2026-02-25T12:15:19,3.916,1.413,29.38,88.08,100.0,,OK
+2026-02-25T12:15:22,3.881,1.492,28.36,87.21,100.0,,OK
+2026-02-25T12:15:26,3.863,0.678,25.85,83.83,100.0,,OK
+2026-02-25T12:15:29,3.842,0.755,27.77,83.24,100.0,,OK
+2026-02-25T12:15:33,3.851,1.535,28.66,88.22,100.0,,OK
+2026-02-25T12:15:36,3.838,0.885,27.99,83.25,100.0,,OK
+2026-02-25T12:15:40,3.826,1.555,29.13,89.23,100.0,,OK
+2026-02-25T12:15:43,3.836,1.316,28.91,81.81,100.0,,OK
+2026-02-25T12:15:47,3.832,1.189,27.44,81.54,100.0,,OK
+2026-02-25T12:15:50,3.821,1.163,27.3,79.31,100.0,,OK
+2026-02-25T12:15:54,3.802,1.231,27.68,78.63,100.0,,OK
+2026-02-25T12:15:57,3.799,1.184,28.3,78.51,100.0,,OK
+2026-02-25T12:16:01,3.777,1.075,28.1,77.91,100.0,,OK
+2026-02-25T12:16:05,3.779,1.445,28.53,77.67,100.0,,OK
+2026-02-25T12:16:08,3.773,1.317,29.36,77.34,100.0,,OK
+2026-02-25T12:16:12,3.789,1.565,28.88,87.36,100.0,,OK
+2026-02-25T12:16:15,3.773,0.975,28.22,77.81,100.0,,OK
+2026-02-25T12:16:19,3.766,1.561,30.16,83.31,100.0,,OK
+2026-02-25T12:16:22,3.743,1.349,28.2,74.11,100.0,,OK
+2026-02-25T12:16:26,3.732,1.599,30.34,81.98,100.0,,OK
+2026-02-25T12:16:29,3.758,1.264,26.7,74.6,100.0,,OK
+2026-02-25T12:16:33,3.734,1.327,27.73,73.44,100.0,,OK
+2026-02-25T12:16:36,3.742,1.033,27.69,74.18,100.0,,OK
+2026-02-25T12:16:40,3.702,0.86,26.55,71.63,100.0,,OK
+2026-02-25T12:16:43,3.722,1.269,28.54,72.98,100.0,,OK
+2026-02-25T12:16:47,3.694,0.909,28.35,71.54,100.0,,OK
+2026-02-25T12:16:50,3.707,1.384,28.34,71.99,100.0,,OK
+2026-02-25T12:16:54,3.722,1.233,29.33,72.94,100.0,,OK
+2026-02-25T12:16:57,3.687,0.837,26.5,70.59,100.0,,OK
+2026-02-25T12:17:01,3.677,0.938,27.46,69.52,100.0,,OK
+2026-02-25T12:17:04,3.669,0.996,28.04,68.8,100.0,,OK
+2026-02-25T12:17:08,3.651,1.581,28.2,75.69,100.0,,OK
+2026-02-25T12:17:11,3.659,1.17,27.32,68.47,100.0,,OK
+2026-02-25T12:17:15,3.658,1.489,29.58,68.57,100.0,,OK
+2026-02-25T12:17:18,3.636,1.441,28.46,67.8,100.0,,OK
+2026-02-25T12:17:22,3.636,1.254,28.86,66.96,100.0,,OK
+2026-02-25T12:17:25,3.614,0.678,27.0,68.71,100.0,,OK
+2026-02-25T12:17:29,3.636,1.079,26.41,66.78,100.0,,OK
+2026-02-25T12:17:32,3.626,1.911,28.58,74.96,100.0,,OK
+2026-02-25T12:17:36,3.598,1.343,27.89,64.21,100.0,,OK
+2026-02-25T12:17:40,3.601,0.71,25.44,66.55,100.0,,OK
+2026-02-25T12:17:43,3.59,1.425,27.62,62.45,100.0,,OK
+2026-02-25T12:17:47,3.566,1.149,27.85,60.89,100.0,,OK
+2026-02-25T12:17:50,3.593,1.521,30.84,70.43,100.0,,OK
+2026-02-25T12:17:54,3.583,1.49,29.02,64.91,100.0,,OK
+2026-02-25T12:17:57,3.526,1.022,26.55,57.61,100.0,,OK
+2026-02-25T12:18:01,3.56,1.517,28.24,67.22,100.0,,OK
+2026-02-25T12:18:04,3.514,1.208,28.43,56.86,100.0,,OK
+2026-02-25T12:18:08,3.524,1.233,27.52,57.25,100.0,,OK
+2026-02-25T12:18:12,3.542,0.877,26.56,59.99,100.0,,OK
+2026-02-25T12:18:15,3.563,1.195,27.66,60.85,100.0,,OK
+2026-02-25T12:18:19,3.506,1.032,27.38,56.79,100.0,,OK
+2026-02-25T12:18:22,3.512,1.19,28.5,56.84,100.0,,OK
+2026-02-25T12:18:26,3.519,1.371,27.13,57.16,100.0,,OK
+2026-02-25T12:18:29,3.505,1.342,28.32,56.89,100.0,,OK
+2026-02-25T12:18:33,3.499,1.301,28.42,56.66,100.0,,OK
+2026-02-25T12:18:36,3.464,0.706,25.28,55.67,100.0,,OK
+2026-02-25T12:18:40,3.502,1.35,27.54,56.81,100.0,,OK
+2026-02-25T12:18:44,3.446,1.126,28.47,54.05,100.0,,OK
+2026-02-25T12:18:47,3.48,0.97,28.39,55.9,100.0,,OK
+2026-02-25T12:18:51,3.454,0.798,27.5,55.01,100.0,,OK
+2026-02-25T12:18:54,3.494,1.479,27.87,57.19,100.0,,OK
+2026-02-25T12:18:58,3.434,0.867,27.61,53.8,100.0,,OK
+2026-02-25T12:19:01,3.443,1.206,28.45,53.9,100.0,,OK
+2026-02-25T12:19:05,3.444,1.491,29.25,55.42,100.0,,OK
+2026-02-25T12:19:09,3.454,0.983,27.11,54.84,100.0,,OK
+2026-02-25T12:19:12,3.421,0.706,27.17,52.21,100.0,,OK
+2026-02-25T12:19:16,3.39,1.248,28.59,51.4,100.0,,OK
+2026-02-25T12:19:19,3.385,1.158,28.6,51.15,100.0,,OK
+2026-02-25T12:19:23,3.395,1.252,27.36,51.53,100.0,,OK
+2026-02-25T12:19:26,3.429,1.275,27.07,53.11,100.0,,OK
+2026-02-25T12:19:30,3.381,0.949,27.1,49.29,100.0,,OK
+2026-02-25T12:19:33,3.377,1.182,26.96,50.2,100.0,,OK
+2026-02-25T12:19:37,3.401,1.616,28.12,57.49,100.0,,OK
+2026-02-25T12:19:41,3.348,0.903,26.76,46.54,100.0,,OK
+2026-02-25T12:19:44,3.349,1.042,27.75,45.88,100.0,,OK
+2026-02-25T12:19:48,3.359,1.32,27.58,47.07,100.0,,OK
+2026-02-25T12:19:51,3.346,0.504,25.1,44.81,100.0,,OK
+2026-02-25T12:19:55,3.335,1.096,27.74,45.57,100.0,,OK
+2026-02-25T12:19:58,3.316,1.183,28.69,45.38,100.0,,OK
+2026-02-25T12:20:02,3.332,1.078,29.19,45.5,100.0,,OK
+2026-02-25T12:20:05,3.326,1.169,26.62,46.31,100.0,,OK
+2026-02-25T12:20:09,3.298,0.785,26.95,43.39,100.0,,OK
+2026-02-25T12:20:12,3.282,1.122,27.11,42.55,100.0,,OK
+2026-02-25T12:20:16,3.281,1.292,26.91,42.51,100.0,,OK
+2026-02-25T12:20:19,3.264,1.407,29.58,41.63,100.0,,OK
+2026-02-25T12:20:23,3.269,1.108,28.34,40.41,100.0,,OK
+2026-02-25T12:20:26,3.298,1.061,27.58,43.82,100.0,,OK
+2026-02-25T12:20:30,3.268,1.26,27.32,40.51,100.0,,OK
+2026-02-25T12:20:34,3.219,1.557,28.63,44.43,100.0,,OK
+2026-02-25T12:20:37,3.237,0.986,27.4,38.27,100.0,,OK
+2026-02-25T12:20:41,3.228,1.329,27.78,37.59,100.0,,OK
+2026-02-25T12:20:45,3.251,1.182,27.43,38.89,100.0,,OK
+2026-02-25T12:20:48,3.229,1.382,26.86,37.63,100.0,,OK
+2026-02-25T12:20:52,3.227,2.017,29.66,45.5,100.0,,OK
+2026-02-25T12:20:56,3.21,1.551,29.87,43.08,100.0,,OK
+2026-02-25T12:20:59,3.197,1.004,27.67,34.25,100.0,,OK
+2026-02-25T12:21:03,3.202,1.573,28.56,42.84,100.0,,OK
+2026-02-25T12:21:07,3.189,1.174,28.34,33.74,100.0,,OK
+2026-02-25T12:21:10,3.184,0.687,26.05,33.32,100.0,,OK
+2026-02-25T12:21:14,3.197,1.202,28.19,33.91,100.0,,OK
+2026-02-25T12:21:18,3.173,0.966,27.28,32.87,100.0,,OK
+2026-02-25T12:21:21,3.153,1.441,28.44,32.63,100.0,,OK
+2026-02-25T12:21:25,3.159,1.905,29.24,40.72,100.0,,OK
+2026-02-25T12:21:28,3.12,1.118,28.43,30.49,100.0,,OK
+2026-02-25T12:21:32,3.124,1.306,28.77,31.42,100.0,,OK
+2026-02-25T12:21:36,3.123,1.27,28.65,30.88,100.0,,OK
+2026-02-25T12:21:39,3.138,1.252,27.8,31.23,100.0,,OK
+2026-02-25T12:21:42,3.149,1.512,27.56,38.54,100.0,,OK
+2026-02-25T12:21:46,3.106,1.208,27.88,29.41,100.0,,OK
+2026-02-25T12:21:49,3.118,1.314,28.59,30.53,100.0,,OK
+2026-02-25T16:05:37,3.78,0.68,25.0,78.53,100.0,,OK
+2026-02-27T09:13:39,4.43,5.92,77.0,98.35,100.0,Thermal Runaway Risk — High temp + high current simultaneously|Severe Thermal Stress — 77.0°C exceeds safe operating zone|Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-27T09:13:52,4.43,5.92,10.0,99.13,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-27T09:17:46,3.78,0.68,25.0,78.53,100.0,,OK
+2026-02-27T15:06:05,4.176,1.553,29.13,99.0,100.0,,ADVISORY
+2026-02-27T15:06:06,4.182,1.025,27.98,94.1,100.0,,ADVISORY
+2026-02-27T15:06:08,4.198,1.783,29.73,99.57,100.0,,ADVISORY
+2026-02-27T15:06:10,4.159,1.408,29.03,97.01,100.0,,ADVISORY
+2026-02-27T15:06:12,4.176,0.671,27.44,93.47,100.0,,ADVISORY
+2026-02-27T15:06:14,4.154,1.117,28.65,96.16,100.0,,ADVISORY
+2026-02-27T15:06:16,4.169,1.497,27.68,96.53,100.0,,ADVISORY
+2026-02-27T15:06:21,4.141,1.794,27.82,98.31,100.0,,OK
+2026-02-27T15:06:22,4.093,1.709,29.41,99.71,100.0,,OK
+2026-02-27T15:06:26,4.09,0.754,26.18,93.92,100.0,,OK
+2026-02-27T15:06:31,4.084,0.999,28.4,94.18,100.0,,OK
+2026-02-27T15:06:35,4.105,1.32,27.78,95.21,100.0,,OK
+2026-02-27T15:06:35,3.78,0.68,25.0,78.53,100.0,,OK
+2026-02-27T15:06:36,3.78,0.68,25.0,78.53,100.0,,OK
+2026-02-27T15:06:38,3.78,0.68,25.0,78.53,100.0,,OK
+2026-02-27T15:06:40,3.78,0.68,25.0,78.53,100.0,,OK
+2026-02-27T15:25:38,3.78,0.68,25.0,78.53,100.0,,OK
+2026-02-27T15:27:24,4.11,0.68,74.5,95.18,100.0,Severe Thermal Stress — 74.5°C exceeds safe operating zone,WARNING
+2026-02-27T15:30:21,4.11,0.68,78.5,95.18,100.0,Severe Thermal Stress — 78.5°C exceeds safe operating zone,WARNING
+2026-02-27T15:34:45,3.78,0.68,78.5,78.84,100.0,Severe Thermal Stress — 78.5°C exceeds safe operating zone,CRITICAL
+2026-02-27T15:34:57,3.78,0.68,78.5,78.84,100.0,Severe Thermal Stress — 78.5°C exceeds safe operating zone,CRITICAL
+2026-02-27T15:34:58,3.78,0.68,78.5,78.84,100.0,Severe Thermal Stress — 78.5°C exceeds safe operating zone,CRITICAL
+2026-02-27T15:34:58,3.78,0.68,78.5,78.84,100.0,Severe Thermal Stress — 78.5°C exceeds safe operating zone,CRITICAL
+2026-02-27T15:35:02,3.78,0.68,78.5,78.84,100.0,Severe Thermal Stress — 78.5°C exceeds safe operating zone,CRITICAL
+2026-02-27T15:35:03,3.78,0.68,78.5,78.84,100.0,Severe Thermal Stress — 78.5°C exceeds safe operating zone,CRITICAL
+2026-02-27T15:35:04,3.78,0.68,78.5,78.84,100.0,Severe Thermal Stress — 78.5°C exceeds safe operating zone,CRITICAL
+2026-02-27T22:43:04,3.78,0.68,25.0,78.53,100.0,,OK
+2026-02-28T09:38:45,3.78,0.68,25.0,78.53,100.0,,OK
+2026-02-28T09:38:47,3.78,0.68,25.0,78.53,100.0,,OK
+2026-02-28T09:41:16,4.168,0.955,27.14,94.11,100.0,,ADVISORY
+2026-02-28T09:41:18,4.198,1.337,28.8,96.43,100.0,,ADVISORY
+2026-02-28T09:41:19,4.164,0.763,26.93,93.95,100.0,,ADVISORY
+2026-02-28T09:41:21,4.194,0.751,25.84,93.32,100.0,,ADVISORY
+2026-02-28T09:41:23,4.181,1.106,27.52,94.16,100.0,,ADVISORY
+2026-02-28T09:41:24,4.163,1.685,29.26,99.78,100.0,,ADVISORY
+2026-02-28T09:41:26,4.15,1.236,27.35,94.24,100.0,,OK
+2026-02-28T09:41:27,4.148,1.556,29.34,99.15,100.0,,OK
+2026-02-28T10:16:53,3.78,0.68,25.0,78.53,100.0,,OK
+2026-02-28T10:34:01,3.78,0.68,78.0,78.84,100.0,Severe Thermal Stress — 78.0°C exceeds safe operating zone,CRITICAL
+2026-02-28T10:35:17,3.78,0.68,78.0,78.84,100.0,Severe Thermal Stress — 78.0°C exceeds safe operating zone,CRITICAL
+2026-02-28T10:35:21,3.78,0.68,78.0,78.84,100.0,Severe Thermal Stress — 78.0°C exceeds safe operating zone,CRITICAL
+2026-02-28T10:35:24,3.78,0.68,78.0,78.84,100.0,Severe Thermal Stress — 78.0°C exceeds safe operating zone,CRITICAL
+2026-02-28T10:35:29,3.78,0.68,78.0,78.84,100.0,Severe Thermal Stress — 78.0°C exceeds safe operating zone,CRITICAL
+2026-02-28T10:35:30,3.78,0.68,78.0,78.84,100.0,Severe Thermal Stress — 78.0°C exceeds safe operating zone,CRITICAL
+2026-02-28T10:35:31,3.78,0.68,78.0,78.84,100.0,Severe Thermal Stress — 78.0°C exceeds safe operating zone,CRITICAL
+2026-02-28T10:38:32,3.78,0.68,78.0,78.84,100.0,Severe Thermal Stress — 78.0°C exceeds safe operating zone,CRITICAL
+2026-02-28T10:38:49,3.78,0.68,78.0,78.84,100.0,Severe Thermal Stress — 78.0°C exceeds safe operating zone,CRITICAL
+2026-02-28T10:38:50,3.78,0.68,78.0,78.84,100.0,Severe Thermal Stress — 78.0°C exceeds safe operating zone,CRITICAL
+2026-02-28T10:38:50,3.78,0.68,78.0,78.84,100.0,Severe Thermal Stress — 78.0°C exceeds safe operating zone,CRITICAL
+2026-02-28T10:38:50,3.78,0.68,78.0,78.84,100.0,Severe Thermal Stress — 78.0°C exceeds safe operating zone,CRITICAL
+2026-02-28T10:38:51,3.78,0.68,78.0,78.84,100.0,Severe Thermal Stress — 78.0°C exceeds safe operating zone,CRITICAL
+2026-02-28T10:38:51,3.78,0.68,78.0,78.84,100.0,Severe Thermal Stress — 78.0°C exceeds safe operating zone,CRITICAL
+2026-02-28T10:38:51,3.78,0.68,78.0,78.84,100.0,Severe Thermal Stress — 78.0°C exceeds safe operating zone,CRITICAL
+2026-02-28T10:38:51,3.78,0.68,78.0,78.84,100.0,Severe Thermal Stress — 78.0°C exceeds safe operating zone,CRITICAL
+2026-02-28T10:43:31,3.78,0.68,79.5,78.84,100.0,Severe Thermal Stress — 79.5°C exceeds safe operating zone,CRITICAL
+2026-02-28T10:43:34,3.78,0.68,79.5,78.84,100.0,Severe Thermal Stress — 79.5°C exceeds safe operating zone,CRITICAL
+2026-02-28T10:43:45,3.78,0.68,79.5,78.84,100.0,Severe Thermal Stress — 79.5°C exceeds safe operating zone,CRITICAL
+2026-02-28T10:43:47,3.78,0.68,79.5,78.84,100.0,Severe Thermal Stress — 79.5°C exceeds safe operating zone,CRITICAL
+2026-02-28T10:43:48,3.78,0.68,79.5,78.84,100.0,Severe Thermal Stress — 79.5°C exceeds safe operating zone,CRITICAL
+2026-02-28T10:43:53,3.78,0.68,79.5,78.84,100.0,Severe Thermal Stress — 79.5°C exceeds safe operating zone,CRITICAL
+2026-02-28T11:29:35,3.78,0.68,77.5,78.84,100.0,Severe Thermal Stress — 77.5°C exceeds safe operating zone,CRITICAL
+2026-02-28T11:38:44,4.2,5.44,20.5,99.4,99.97,,WARNING
+2026-02-28T11:38:58,4.2,5.44,20.5,99.4,99.97,,WARNING
+2026-02-28T11:39:50,4.5,6.0,20.5,99.02,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T14:08:29,3.78,0.68,78.5,78.84,100.0,Severe Thermal Stress — 78.5°C exceeds safe operating zone,CRITICAL
+2026-02-28T14:13:22,4.198,1.344,27.6,94.52,100.0,,ADVISORY
+2026-02-28T14:13:24,4.157,1.489,28.2,96.48,100.0,,ADVISORY
+2026-02-28T14:13:26,4.197,1.387,28.0,95.15,100.0,,ADVISORY
+2026-02-28T14:13:27,4.202,1.325,27.7,94.53,100.0,Overcharge Pattern Detected — voltage high while charging at high SoC,ADVISORY
+2026-02-28T14:13:29,4.154,0.986,27.9,94.06,100.0,,ADVISORY
+2026-02-28T14:13:31,4.168,0.993,27.2,94.09,100.0,,ADVISORY
+2026-02-28T14:13:32,4.137,1.563,28.0,97.5,100.0,,OK
+2026-02-28T14:13:34,4.155,1.229,28.2,94.22,100.0,,ADVISORY
+2026-02-28T14:13:36,4.134,1.424,29.4,96.93,100.0,,OK
+2026-02-28T14:13:37,4.122,1.466,27.7,96.45,100.0,,OK
+2026-02-28T14:13:39,4.117,1.016,27.6,94.22,100.0,,OK
+2026-02-28T14:13:40,4.125,2.158,29.6,100.0,100.0,,OK
+2026-02-28T14:13:42,4.107,1.438,29.0,97.03,100.0,,OK
+2026-02-28T14:13:43,4.116,1.402,30.0,96.64,100.0,,OK
+2026-02-28T14:13:44,4.096,1.267,28.2,95.14,100.0,,OK
+2026-02-28T14:13:46,4.081,1.276,28.1,95.09,100.0,,OK
+2026-02-28T14:13:52,4.073,1.032,26.2,94.14,100.0,,OK
+2026-02-28T14:23:55,3.78,0.68,25.0,78.53,100.0,,OK
+2026-02-28T14:24:41,4.39,5.92,78.5,98.35,100.0,Thermal Runaway Risk — High temp + high current simultaneously|Severe Thermal Stress — 78.5°C exceeds safe operating zone|Overcharge Pattern Detected — voltage high while charging at high SoC,CRITICAL
+2026-02-28T14:25:40,3.78,0.68,25.0,78.53,100.0,,OK
+2026-02-28T14:27:44,3.78,0.68,25.0,78.53,100.0,,OK
+2026-02-28T22:00:13,3.78,0.68,75.5,78.84,100.0,Severe Thermal Stress — 75.5°C exceeds safe operating zone,CRITICAL
+2026-02-28T22:17:08,4.16,4.03,75.5,98.7,100.0,Thermal Runaway Risk — High temp + high current simultaneously|Severe Thermal Stress — 75.5°C exceeds safe operating zone,CRITICAL
+2026-02-28T23:02:27,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:02:29,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:02:31,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:02:33,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:02:35,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:02:37,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:02:39,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:02:40,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:02:42,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:02:44,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:02:46,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:02:47,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:02:49,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:02:51,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:02:53,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:02:55,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:02:57,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:02:58,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:00,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:02,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:04,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:05,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:07,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:09,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:10,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:12,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:14,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:16,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:17,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:19,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:21,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:23,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:24,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:26,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:28,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:30,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:31,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:33,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:35,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:37,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:38,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:40,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:42,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:44,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:46,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:47,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:49,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:51,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:53,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:55,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:56,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:03:58,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:00,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:01,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:03,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:05,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:07,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:09,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:11,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:12,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:14,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:16,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:17,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:19,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:21,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:23,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:24,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:26,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:28,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:30,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:32,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:33,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:35,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:37,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:39,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:40,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:42,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:44,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:46,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:47,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:49,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:51,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:53,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:55,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:56,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:04:58,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:00,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:02,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:04,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:05,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:07,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:09,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:11,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:12,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:14,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:16,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:18,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:19,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:21,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:23,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:25,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:26,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:28,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:30,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:32,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:33,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:35,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:37,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:38,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:40,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:42,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:44,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:46,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:47,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:49,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:51,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:53,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:55,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:56,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:05:58,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:00,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:01,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:03,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:05,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:07,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:09,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:10,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:12,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:14,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:16,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:17,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:19,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:21,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:23,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:24,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:26,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:28,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:29,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:31,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:33,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:35,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:37,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:38,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:40,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:42,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:44,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:45,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:47,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:49,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:51,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:52,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:54,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:56,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:58,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:06:59,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:07:01,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:07:03,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:07:05,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:07:07,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:07:08,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:07:10,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:07:12,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:07:14,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:07:15,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:07:17,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:07:19,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:07:21,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:07:23,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:07:25,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:07:26,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:07:28,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:07:30,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:07:32,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:07:34,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:07:36,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:07:37,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:07:39,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:07:41,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:07:43,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:07:45,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-02-28T23:07:46,4.5,0.68,10.3,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-03-01T09:07:47,2.804,0.68,73.7,15.12,100.0,Severe Thermal Stress — 73.7°C exceeds safe operating zone,CRITICAL
+2026-03-01T09:08:16,2.804,0.68,10.0,12.57,99.97,Deep Discharge Risk — voltage and SoC both critically low,ADVISORY
+2026-03-01T09:08:34,4.5,0.68,73.7,95.13,100.0,Severe Thermal Stress — 73.7°C exceeds safe operating zone|Overcharge Pattern Detected — voltage high while charging at high SoC,CRITICAL
+2026-03-01T09:09:29,4.5,0.68,73.8,95.13,100.0,Severe Thermal Stress — 73.8°C exceeds safe operating zone|Overcharge Pattern Detected — voltage high while charging at high SoC,CRITICAL
+2026-03-01T09:09:48,4.5,0.68,73.8,95.13,100.0,Severe Thermal Stress — 73.8°C exceeds safe operating zone|Overcharge Pattern Detected — voltage high while charging at high SoC,CRITICAL
+2026-03-01T09:10:21,4.5,0.68,41.9,95.17,100.0,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-03-01T09:10:47,3.542,0.68,73.8,60.61,100.0,Severe Thermal Stress — 73.8°C exceeds safe operating zone,CRITICAL
+2026-03-01T09:13:03,3.526,0.68,73.9,58.27,100.0,Severe Thermal Stress — 73.9°C exceeds safe operating zone,CRITICAL
+2026-03-01T09:13:10,4.5,0.68,73.8,95.13,100.0,Severe Thermal Stress — 73.8°C exceeds safe operating zone|Overcharge Pattern Detected — voltage high while charging at high SoC,CRITICAL
+2026-03-01T09:15:36,4.5,0.68,73.8,95.13,100.0,Severe Thermal Stress — 73.8°C exceeds safe operating zone|Overcharge Pattern Detected — voltage high while charging at high SoC,CRITICAL
+2026-03-01T09:15:42,3.759,0.68,73.8,77.13,100.0,Severe Thermal Stress — 73.8°C exceeds safe operating zone,CRITICAL
+2026-03-01T09:15:49,2.5,0.68,49.9,6.01,100.0,Deep Discharge Risk — voltage and SoC both critically low,WARNING
+2026-03-01T09:15:54,2.5,0.68,33.9,4.32,100.0,Deep Discharge Risk — voltage and SoC both critically low,WARNING
+2026-03-01T09:15:58,2.5,0.68,65.9,8.73,100.0,Severe Thermal Stress — 65.9°C exceeds safe operating zone|Deep Discharge Risk — voltage and SoC both critically low,CRITICAL
+2026-03-01T09:15:58,2.5,0.68,65.9,8.73,100.0,Severe Thermal Stress — 65.9°C exceeds safe operating zone|Deep Discharge Risk — voltage and SoC both critically low,CRITICAL
+2026-03-01T09:16:55,2.55,0.68,74.0,10.33,100.0,Severe Thermal Stress — 74.0°C exceeds safe operating zone|Deep Discharge Risk — voltage and SoC both critically low,CRITICAL
+2026-03-01T09:17:10,2.632,0.68,42.0,8.93,100.0,Deep Discharge Risk — voltage and SoC both critically low,WARNING
+2026-03-01T09:17:14,2.632,0.68,10.0,8.74,99.97,Deep Discharge Risk — voltage and SoC both critically low,WARNING
+2026-03-01T09:17:24,2.676,0.68,10.0,9.38,99.97,Deep Discharge Risk — voltage and SoC both critically low,WARNING
+2026-03-01T09:17:32,2.747,0.68,10.0,10.48,99.97,Deep Discharge Risk — voltage and SoC both critically low,WARNING
+2026-03-01T09:17:34,2.747,0.68,10.0,10.48,99.97,Deep Discharge Risk — voltage and SoC both critically low,WARNING
+2026-03-01T09:17:35,2.747,0.68,10.0,10.48,99.97,Deep Discharge Risk — voltage and SoC both critically low,WARNING
+2026-03-01T09:17:42,3.28,0.68,10.0,42.27,99.97,,OK
+2026-03-01T09:18:00,4.06,0.68,42.0,95.19,100.0,,OK
+2026-03-01T09:18:03,4.06,0.68,37.3,95.16,100.0,,OK
+2026-03-01T09:18:20,4.061,0.68,73.9,95.15,100.0,Severe Thermal Stress — 73.9°C exceeds safe operating zone,CRITICAL
+2026-03-01T09:21:35,4.06,0.68,10.0,93.76,99.97,,OK
+2026-03-01T09:21:54,4.226,0.68,34.0,93.82,100.0,Overcharge Pattern Detected — voltage high while charging at high SoC,ADVISORY
+2026-03-01T09:22:01,4.5,0.68,73.9,95.13,100.0,Severe Thermal Stress — 73.9°C exceeds safe operating zone|Overcharge Pattern Detected — voltage high while charging at high SoC,CRITICAL
+2026-03-01T09:22:58,4.5,0.68,10.0,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-03-01T09:23:08,4.5,0.68,26.0,93.32,100.0,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-03-01T09:23:14,4.5,0.68,10.0,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-03-01T09:23:17,4.5,0.68,10.0,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-03-01T09:23:27,3.247,0.68,32.8,38.47,100.0,,OK
+2026-03-01T09:23:30,2.531,0.68,28.2,6.17,100.0,Deep Discharge Risk — voltage and SoC both critically low,WARNING
+2026-03-01T09:24:34,3.013,0.68,59.4,27.29,100.0,,ADVISORY
+2026-03-01T09:25:47,2.513,0.68,10.0,5.99,99.97,Deep Discharge Risk — voltage and SoC both critically low,WARNING
+2026-03-01T09:30:07,2.5,0.68,10.0,4.18,99.97,Deep Discharge Risk — voltage and SoC both critically low,WARNING
+2026-03-01T09:30:23,2.5,0.68,58.2,8.76,100.0,Deep Discharge Risk — voltage and SoC both critically low,WARNING
+2026-03-01T09:30:46,2.5,0.68,65.6,8.73,100.0,Severe Thermal Stress — 65.6°C exceeds safe operating zone|Deep Discharge Risk — voltage and SoC both critically low,CRITICAL
+2026-03-01T09:30:58,2.5,0.68,70.7,8.73,100.0,Severe Thermal Stress — 70.7°C exceeds safe operating zone|Deep Discharge Risk — voltage and SoC both critically low,CRITICAL
+2026-03-01T09:44:23,4.5,0.68,73.8,95.13,100.0,Severe Thermal Stress — 73.8°C exceeds safe operating zone|Overcharge Pattern Detected — voltage high while charging at high SoC,CRITICAL
+2026-03-01T09:44:37,4.5,0.68,10.0,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-03-01T09:44:47,3.383,0.68,10.0,49.8,99.97,,OK
+2026-03-01T09:53:06,2.538,0.68,10.0,6.36,99.97,Deep Discharge Risk — voltage and SoC both critically low,WARNING
+2026-03-01T09:54:31,4.334,0.68,10.0,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-03-01T09:55:05,4.403,0.68,10.0,93.26,99.97,Overcharge Pattern Detected — voltage high while charging at high SoC,WARNING
+2026-03-01T10:40:53,3.78,0.68,70.5,78.84,100.0,Severe Thermal Stress — 70.5°C exceeds safe operating zone,CRITICAL
+2026-05-13T15:03:38,3.78,0.68,25.0,78.53,100.0,,OK
